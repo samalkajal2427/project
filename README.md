@@ -4,7 +4,7 @@ A central repository containing all assignments, projects, exercises, and notes 
 
 ## 📌 Overview
 
-- **Program / Class:** [Name of Internship / Course]
+- **Program / Class:** [Python Using AI]
 - **Duration:** [Start Date] – [End Date]
 - **Focus Areas:** [e.g., Web Development, Data Analysis, Python, UI/UX]
 - **Tech Stack / Tools:** [e.g., HTML, CSS, JavaScript, Python, Git, VS Code]
