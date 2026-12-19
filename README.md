@@ -5,7 +5,7 @@ A central repository containing all assignments, projects, exercises, and notes 
 ## 📌 Overview
 
 - **Program / Class:** [Python Using AI]
-- **Duration:** [Start Date] – [End Date]
+- **Duration:** [10-12-26] – [25-01-27]
 - **Focus Areas:** [e.g., Web Development, Data Analysis, Python, UI/UX]
 - **Tech Stack / Tools:** [e.g., HTML, CSS, JavaScript, Python, Git, VS Code]
 
@@ -13,7 +13,7 @@ A central repository containing all assignments, projects, exercises, and notes 
 
 ```text
 ├── week-01/            # Introduction & setup exercises
-├── week-02/            # [Topic name]
+├── week-02/            # [Python using AI]
 ├── projects/           # Mini-projects and capstones
 ├── notes/              # Class notes and reference sheets
 └── README.md
